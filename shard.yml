@@ -1,0 +1,10 @@
+name: ara4983
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Applied Minimalism Guide — Interactive applied minimalism guide with educational guidance, myths and truths and FAQs (ARA 4983, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4983:
+    main: src/main.cr
