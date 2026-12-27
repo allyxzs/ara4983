@@ -1,0 +1,33 @@
+{
+ "n": 4983,
+ "name": "Applied Minimalism Guide",
+ "function": "Interactive applied minimalism guide with educational guidance, myths and truths and FAQs",
+ "palette": "#48bfe3",
+ "layout": "shelf",
+ "port": 49830,
+ "defaults": [
+  24.0,
+  6.0,
+  1.0,
+  7.0
+ ],
+ "result": [
+  18.0,
+  2.57,
+  13.0,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (minimalist corners)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"52\" r=\"24\" fill=\"none\" stroke=\"#48bfe3\" stroke-width=\"6\"/><path d=\"M24 100 h72\" stroke=\"#48bfe3\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
